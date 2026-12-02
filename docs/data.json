@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T19:14:29+00:00",
+ "generated_at": "2026-12-02T02:31:03+00:00",
  "season": 2026,
  "pot": 60,
  "season_complete": false,
@@ -190,7 +190,9 @@
    "country": "Mexico",
    "date": "2026-11-01",
    "sprint": false,
-   "status": "upcoming"
+   "status": "done",
+   "sprint_pole": null,
+   "pole": null
   },
   {
    "round": 20,
@@ -241,7 +243,7 @@
      "name": "Lando Norris",
      "team": "McLaren",
      "tier": 1,
-     "points": 340.5,
+     "points": 352.5,
      "penalty_points": 0
     },
     {
@@ -249,7 +251,7 @@
      "name": "Andrea Kimi Antonelli",
      "team": "Mercedes",
      "tier": 1,
-     "points": 524.5,
+     "points": 543.5,
      "penalty_points": 1
     },
     {
@@ -257,7 +259,7 @@
      "name": "Carlos Sainz",
      "team": "Williams",
      "tier": 2,
-     "points": 55.5,
+     "points": 59.5,
      "penalty_points": 2
     },
     {
@@ -265,7 +267,7 @@
      "name": "Liam Lawson",
      "team": "RB F1 Team",
      "tier": 2,
-     "points": 151.5,
+     "points": 160.5,
      "penalty_points": 2
     },
     {
@@ -304,6 +306,7 @@
     "16": 40.0,
     "17": 73.0,
     "18": 58.0,
+    "19": 44.0,
     "20": 56.0,
     "21": 64.0,
     "22": 52.0
@@ -327,126 +330,19 @@
     898.0,
     971.0,
     1029.0,
-    1085.0,
-    1149.0,
-    1201.0
+    1073.0,
+    1129.0,
+    1193.0,
+    1245.0
    ],
-   "gross": 1201.0,
+   "gross": 1245.0,
    "penalty_points": 7,
    "penalty_deduction": -35,
    "replacement_penalty": 0,
    "champion_bonus": 0,
-   "total": 1166.0,
+   "total": 1210.0,
    "rank": 1,
    "gap": 0.0
-  },
-  {
-   "name": "Brian",
-   "color_slot": 3,
-   "drivers": [
-    {
-     "key": "leclerc",
-     "name": "Charles Leclerc",
-     "team": "Ferrari",
-     "tier": 1,
-     "points": 301.0,
-     "penalty_points": 0
-    },
-    {
-     "key": "russell",
-     "name": "George Russell",
-     "team": "Mercedes",
-     "tier": 1,
-     "points": 372.0,
-     "penalty_points": 0
-    },
-    {
-     "key": "albon",
-     "name": "Alexander Albon",
-     "team": "Williams",
-     "tier": 2,
-     "points": 21.0,
-     "penalty_points": 2
-    },
-    {
-     "key": "hulkenberg",
-     "name": "Nico H\u00fclkenberg",
-     "team": "Audi",
-     "tier": 2,
-     "points": 92.0,
-     "penalty_points": 0
-    },
-    {
-     "key": "alonso",
-     "name": "Fernando Alonso",
-     "team": "Aston Martin",
-     "tier": 3,
-     "points": 31.0,
-     "penalty_points": 0
-    },
-    {
-     "key": "colapinto",
-     "name": "Franco Colapinto",
-     "team": "Alpine F1 Team",
-     "tier": 3,
-     "points": 89.5,
-     "penalty_points": 5
-    }
-   ],
-   "by_round": {
-    "1": 58.0,
-    "2": 79.5,
-    "3": 39.0,
-    "4": 59.5,
-    "5": 58.5,
-    "6": 23.0,
-    "7": 34.0,
-    "8": 46.0,
-    "9": 0.0,
-    "10": 34.0,
-    "11": 34.0,
-    "12": 78.5,
-    "13": 35.0,
-    "14": 43.0,
-    "15": 53.0,
-    "16": 31.0,
-    "17": 55.5,
-    "18": 37.0,
-    "20": 37.0,
-    "21": 28.0,
-    "22": 43.0
-   },
-   "cumulative": [
-    58.0,
-    137.5,
-    176.5,
-    236.0,
-    294.5,
-    317.5,
-    351.5,
-    397.5,
-    397.5,
-    431.5,
-    465.5,
-    544.0,
-    579.0,
-    622.0,
-    675.0,
-    706.0,
-    761.5,
-    798.5,
-    835.5,
-    863.5,
-    906.5
-   ],
-   "gross": 906.5,
-   "penalty_points": 7,
-   "penalty_deduction": -35,
-   "replacement_penalty": 0,
-   "champion_bonus": 0,
-   "total": 871.5,
-   "rank": 2,
-   "gap": 294.5
   },
   {
    "name": "Josh",
@@ -457,7 +353,7 @@
      "name": "Max Verstappen",
      "team": "Red Bull",
      "tier": 1,
-     "points": 387.5,
+     "points": 417.5,
      "penalty_points": 1
     },
     {
@@ -465,7 +361,7 @@
      "name": "Lewis Hamilton",
      "team": "Ferrari",
      "tier": 1,
-     "points": 313.0,
+     "points": 337.0,
      "penalty_points": 0
     },
     {
@@ -481,7 +377,7 @@
      "name": "Gabriel Bortoleto",
      "team": "Audi",
      "tier": 2,
-     "points": 77.0,
+     "points": 85.0,
      "penalty_points": 0
     },
     {
@@ -520,6 +416,7 @@
     "16": 58.0,
     "17": 80.5,
     "18": 38.0,
+    "19": 62.0,
     "20": 31.0,
     "21": 46.0,
     "22": 36.0
@@ -543,18 +440,129 @@
     632.5,
     713.0,
     751.0,
-    782.0,
-    828.0,
-    864.0
+    813.0,
+    844.0,
+    890.0,
+    926.0
    ],
-   "gross": 864.0,
+   "gross": 926.0,
    "penalty_points": 1,
    "penalty_deduction": -5,
    "replacement_penalty": 0,
    "champion_bonus": 0,
-   "total": 859.0,
+   "total": 921.0,
+   "rank": 2,
+   "gap": 289.0
+  },
+  {
+   "name": "Brian",
+   "color_slot": 3,
+   "drivers": [
+    {
+     "key": "leclerc",
+     "name": "Charles Leclerc",
+     "team": "Ferrari",
+     "tier": 1,
+     "points": 316.0,
+     "penalty_points": 0
+    },
+    {
+     "key": "russell",
+     "name": "George Russell",
+     "team": "Mercedes",
+     "tier": 1,
+     "points": 382.0,
+     "penalty_points": 0
+    },
+    {
+     "key": "albon",
+     "name": "Alexander Albon",
+     "team": "Williams",
+     "tier": 2,
+     "points": 26.0,
+     "penalty_points": 2
+    },
+    {
+     "key": "hulkenberg",
+     "name": "Nico H\u00fclkenberg",
+     "team": "Audi",
+     "tier": 2,
+     "points": 94.0,
+     "penalty_points": 0
+    },
+    {
+     "key": "alonso",
+     "name": "Fernando Alonso",
+     "team": "Aston Martin",
+     "tier": 3,
+     "points": 31.0,
+     "penalty_points": 0
+    },
+    {
+     "key": "colapinto",
+     "name": "Franco Colapinto",
+     "team": "Alpine F1 Team",
+     "tier": 3,
+     "points": 90.5,
+     "penalty_points": 5
+    }
+   ],
+   "by_round": {
+    "1": 58.0,
+    "2": 79.5,
+    "3": 39.0,
+    "4": 59.5,
+    "5": 58.5,
+    "6": 23.0,
+    "7": 34.0,
+    "8": 46.0,
+    "9": 0.0,
+    "10": 34.0,
+    "11": 34.0,
+    "12": 78.5,
+    "13": 35.0,
+    "14": 43.0,
+    "15": 53.0,
+    "16": 31.0,
+    "17": 55.5,
+    "18": 37.0,
+    "19": 33.0,
+    "20": 37.0,
+    "21": 28.0,
+    "22": 43.0
+   },
+   "cumulative": [
+    58.0,
+    137.5,
+    176.5,
+    236.0,
+    294.5,
+    317.5,
+    351.5,
+    397.5,
+    397.5,
+    431.5,
+    465.5,
+    544.0,
+    579.0,
+    622.0,
+    675.0,
+    706.0,
+    761.5,
+    798.5,
+    831.5,
+    868.5,
+    896.5,
+    939.5
+   ],
+   "gross": 939.5,
+   "penalty_points": 7,
+   "penalty_deduction": -35,
+   "replacement_penalty": 0,
+   "champion_bonus": 0,
+   "total": 904.5,
    "rank": 3,
-   "gap": 307.0
+   "gap": 305.5
   }
  ],
  "drivers": [
@@ -563,7 +571,7 @@
    "name": "Andrea Kimi Antonelli",
    "team": "Mercedes",
    "owner": "Cooper",
-   "points": 524.5,
+   "points": 543.5,
    "tier": 1,
    "penalty_points": 1,
    "by_round": {
@@ -584,6 +592,7 @@
     "16": 24,
     "17": 26.5,
     "18": 33,
+    "19": 19,
     "20": 12,
     "21": 18,
     "22": 30
@@ -776,6 +785,17 @@
      "sprint_pole": 0,
      "total": 33
     },
+    "19": {
+     "race_pos": 3,
+     "race_status": "Finished",
+     "quali_pos": null,
+     "sprint_pos": null,
+     "race": 19,
+     "pole": 0,
+     "sprint": 0,
+     "sprint_pole": 0,
+     "total": 19
+    },
     "20": {
      "race_pos": 5,
      "race_status": "Finished",
@@ -816,7 +836,7 @@
    "name": "Max Verstappen",
    "team": "Red Bull",
    "owner": "Josh",
-   "points": 387.5,
+   "points": 417.5,
    "tier": 1,
    "penalty_points": 1,
    "by_round": {
@@ -837,6 +857,7 @@
     "16": 33,
     "17": 49.5,
     "18": 19,
+    "19": 30,
     "20": 24,
     "21": 30,
     "22": 15
@@ -1029,6 +1050,17 @@
      "sprint_pole": 0,
      "total": 19
     },
+    "19": {
+     "race_pos": 1,
+     "race_status": "Finished",
+     "quali_pos": null,
+     "sprint_pos": null,
+     "race": 30,
+     "pole": 0,
+     "sprint": 0,
+     "sprint_pole": 0,
+     "total": 30
+    },
     "20": {
      "race_pos": 2,
      "race_status": "Finished",
@@ -1069,7 +1101,7 @@
    "name": "George Russell",
    "team": "Mercedes",
    "owner": "Brian",
-   "points": 372.0,
+   "points": 382.0,
    "tier": 1,
    "penalty_points": 0,
    "by_round": {
@@ -1090,6 +1122,7 @@
     "16": 0,
     "17": 7,
     "18": 8,
+    "19": 10,
     "20": 15,
     "21": 7,
     "22": 27
@@ -1282,6 +1315,17 @@
      "sprint_pole": 0,
      "total": 8
     },
+    "19": {
+     "race_pos": 6,
+     "race_status": "Finished",
+     "quali_pos": null,
+     "sprint_pos": null,
+     "race": 10,
+     "pole": 0,
+     "sprint": 0,
+     "sprint_pole": 0,
+     "total": 10
+    },
     "20": {
      "race_pos": 4,
      "race_status": "Finished",
@@ -1322,7 +1366,7 @@
    "name": "Lando Norris",
    "team": "McLaren",
    "owner": "Cooper",
-   "points": 340.5,
+   "points": 352.5,
    "tier": 1,
    "penalty_points": 0,
    "by_round": {
@@ -1343,6 +1387,7 @@
     "16": 7,
     "17": 19,
     "18": 12,
+    "19": 12,
     "20": 33,
     "21": 24,
     "22": 12
@@ -1535,6 +1580,17 @@
      "sprint_pole": 0,
      "total": 12
     },
+    "19": {
+     "race_pos": 5,
+     "race_status": "Finished",
+     "quali_pos": null,
+     "sprint_pos": null,
+     "race": 12,
+     "pole": 0,
+     "sprint": 0,
+     "sprint_pole": 0,
+     "total": 12
+    },
     "20": {
      "race_pos": 1,
      "race_status": "Finished",
@@ -1575,7 +1631,7 @@
    "name": "Lewis Hamilton",
    "team": "Ferrari",
    "owner": "Josh",
-   "points": 313.0,
+   "points": 337.0,
    "tier": 1,
    "penalty_points": 0,
    "by_round": {
@@ -1597,6 +1653,7 @@
     "16": 19,
     "17": 22,
     "18": 15,
+    "19": 24,
     "20": 7,
     "21": 9,
     "22": 10
@@ -1800,6 +1857,17 @@
      "sprint_pole": 0,
      "total": 15
     },
+    "19": {
+     "race_pos": 2,
+     "race_status": "Finished",
+     "quali_pos": null,
+     "sprint_pos": null,
+     "race": 24,
+     "pole": 0,
+     "sprint": 0,
+     "sprint_pole": 0,
+     "total": 24
+    },
     "20": {
      "race_pos": 9,
      "race_status": "Lapped",
@@ -1840,7 +1908,7 @@
    "name": "Charles Leclerc",
    "team": "Ferrari",
    "owner": "Brian",
-   "points": 301.0,
+   "points": 316.0,
    "tier": 1,
    "penalty_points": 0,
    "by_round": {
@@ -1861,6 +1929,7 @@
     "16": 15,
     "17": 33.5,
     "18": 24,
+    "19": 15,
     "20": 8,
     "21": 6,
     "22": 9
@@ -2053,6 +2122,17 @@
      "sprint_pole": 0,
      "total": 24
     },
+    "19": {
+     "race_pos": 4,
+     "race_status": "Finished",
+     "quali_pos": null,
+     "sprint_pos": null,
+     "race": 15,
+     "pole": 0,
+     "sprint": 0,
+     "sprint_pole": 0,
+     "total": 15
+    },
     "20": {
      "race_pos": 8,
      "race_status": "Finished",
@@ -2093,7 +2173,7 @@
    "name": "Oscar Piastri",
    "team": "McLaren",
    "owner": "Unowned",
-   "points": 245.5,
+   "points": 248.5,
    "tier": 1,
    "penalty_points": 0,
    "by_round": {
@@ -2114,6 +2194,7 @@
     "16": 10,
     "17": 13,
     "18": 9,
+    "19": 3,
     "20": 10,
     "21": 19,
     "22": 19
@@ -2306,6 +2387,17 @@
      "sprint_pole": 0,
      "total": 9
     },
+    "19": {
+     "race_pos": 13,
+     "race_status": "Finished",
+     "quali_pos": null,
+     "sprint_pos": null,
+     "race": 3,
+     "pole": 0,
+     "sprint": 0,
+     "sprint_pole": 0,
+     "total": 3
+    },
     "20": {
      "race_pos": 6,
      "race_status": "Finished",
@@ -2346,7 +2438,7 @@
    "name": "Isack Hadjar",
    "team": "Red Bull",
    "owner": "Unowned",
-   "points": 162.0,
+   "points": 169.0,
    "tier": 1,
    "penalty_points": 0,
    "by_round": {
@@ -2364,6 +2456,7 @@
     "16": 12,
     "17": 6,
     "18": 10,
+    "19": 7,
     "20": 19,
     "21": 1,
     "22": 8
@@ -2523,6 +2616,17 @@
      "sprint_pole": 0,
      "total": 10
     },
+    "19": {
+     "race_pos": 9,
+     "race_status": "Finished",
+     "quali_pos": null,
+     "sprint_pos": null,
+     "race": 7,
+     "pole": 0,
+     "sprint": 0,
+     "sprint_pole": 0,
+     "total": 7
+    },
     "20": {
      "race_pos": 3,
      "race_status": "Finished",
@@ -2563,7 +2667,7 @@
    "name": "Liam Lawson",
    "team": "RB F1 Team",
    "owner": "Cooper",
-   "points": 151.5,
+   "points": 160.5,
    "tier": 2,
    "penalty_points": 2,
    "by_round": {
@@ -2584,6 +2688,7 @@
     "16": 9,
     "17": 15,
     "18": 7,
+    "19": 9,
     "20": 9,
     "21": 2,
     "22": 7
@@ -2776,6 +2881,17 @@
      "sprint_pole": 0,
      "total": 7
     },
+    "19": {
+     "race_pos": 7,
+     "race_status": "Finished",
+     "quali_pos": null,
+     "sprint_pos": null,
+     "race": 9,
+     "pole": 0,
+     "sprint": 0,
+     "sprint_pole": 0,
+     "total": 9
+    },
     "20": {
      "race_pos": 7,
      "race_status": "Finished",
@@ -2837,6 +2953,7 @@
     "16": 0,
     "17": 8.5,
     "18": 6,
+    "19": 0,
     "20": 2,
     "21": 12,
     "22": 2
@@ -3029,6 +3146,17 @@
      "sprint_pole": 0,
      "total": 6
     },
+    "19": {
+     "race_pos": 17,
+     "race_status": "Finished",
+     "quali_pos": null,
+     "sprint_pos": null,
+     "race": 0,
+     "pole": 0,
+     "sprint": 0,
+     "sprint_pole": 0,
+     "total": 0
+    },
     "20": {
      "race_pos": 14,
      "race_status": "Lapped",
@@ -3090,6 +3218,7 @@
     "16": 6,
     "17": 2.5,
     "18": 4,
+    "19": 0,
     "20": 5,
     "21": 0,
     "22": 0
@@ -3282,6 +3411,17 @@
      "sprint_pole": 0,
      "total": 4
     },
+    "19": {
+     "race_pos": null,
+     "race_status": "Retired",
+     "quali_pos": null,
+     "sprint_pos": null,
+     "race": 0,
+     "pole": 0,
+     "sprint": 0,
+     "sprint_pole": 0,
+     "total": 0
+    },
     "20": {
      "race_pos": 11,
      "race_status": "Lapped",
@@ -3322,7 +3462,7 @@
    "name": "Nico H\u00fclkenberg",
    "team": "Audi",
    "owner": "Brian",
-   "points": 92.0,
+   "points": 94.0,
    "tier": 2,
    "penalty_points": 0,
    "by_round": {
@@ -3343,6 +3483,7 @@
     "16": 5,
     "17": 12.5,
     "18": 5,
+    "19": 2,
     "20": 6,
     "21": 5,
     "22": 4
@@ -3535,6 +3676,17 @@
      "sprint_pole": 0,
      "total": 5
     },
+    "19": {
+     "race_pos": 14,
+     "race_status": "Finished",
+     "quali_pos": null,
+     "sprint_pos": null,
+     "race": 2,
+     "pole": 0,
+     "sprint": 0,
+     "sprint_pole": 0,
+     "total": 2
+    },
     "20": {
      "race_pos": 10,
      "race_status": "Lapped",
@@ -3575,7 +3727,7 @@
    "name": "Franco Colapinto",
    "team": "Alpine F1 Team",
    "owner": "Brian",
-   "points": 89.5,
+   "points": 90.5,
    "tier": 3,
    "penalty_points": 5,
    "by_round": {
@@ -3596,6 +3748,7 @@
     "16": 3,
     "17": 0,
     "18": 0,
+    "19": 1,
     "20": 3,
     "21": 10,
     "22": 3
@@ -3788,6 +3941,17 @@
      "sprint_pole": 0,
      "total": 0
     },
+    "19": {
+     "race_pos": 15,
+     "race_status": "Finished",
+     "quali_pos": null,
+     "sprint_pos": null,
+     "race": 1,
+     "pole": 0,
+     "sprint": 0,
+     "sprint_pole": 0,
+     "total": 1
+    },
     "20": {
      "race_pos": 13,
      "race_status": "Lapped",
@@ -3828,7 +3992,7 @@
    "name": "Gabriel Bortoleto",
    "team": "Audi",
    "owner": "Josh",
-   "points": 77.0,
+   "points": 85.0,
    "tier": 2,
    "penalty_points": 0,
    "by_round": {
@@ -3849,6 +4013,7 @@
     "16": 0,
     "17": 0,
     "18": 3,
+    "19": 8,
     "20": 0,
     "21": 4,
     "22": 6
@@ -4041,6 +4206,17 @@
      "sprint_pole": 0,
      "total": 3
     },
+    "19": {
+     "race_pos": 8,
+     "race_status": "Finished",
+     "quali_pos": null,
+     "sprint_pos": null,
+     "race": 8,
+     "pole": 0,
+     "sprint": 0,
+     "sprint_pole": 0,
+     "total": 8
+    },
     "20": {
      "race_pos": 16,
      "race_status": "Lapped",
@@ -4102,6 +4278,7 @@
     "16": 2,
     "17": 9,
     "18": 0,
+    "19": 0,
     "20": 0,
     "21": 3,
     "22": 5
@@ -4294,6 +4471,17 @@
      "sprint_pole": 0,
      "total": 0
     },
+    "19": {
+     "race_pos": null,
+     "race_status": "Retired",
+     "quali_pos": null,
+     "sprint_pos": null,
+     "race": 0,
+     "pole": 0,
+     "sprint": 0,
+     "sprint_pole": 0,
+     "total": 0
+    },
     "20": {
      "race_pos": 17,
      "race_status": "Lapped",
@@ -4326,6 +4514,271 @@
      "sprint": 0,
      "sprint_pole": 0,
      "total": 5
+    }
+   }
+  },
+  {
+   "key": "sainz",
+   "name": "Carlos Sainz",
+   "team": "Williams",
+   "owner": "Cooper",
+   "points": 59.5,
+   "tier": 2,
+   "penalty_points": 2,
+   "by_round": {
+    "1": 1,
+    "2": 9,
+    "3": 1,
+    "4": 8.5,
+    "5": 10,
+    "6": 0,
+    "7": 4,
+    "8": 0,
+    "10": 0,
+    "11": 0,
+    "12": 0,
+    "13": 3,
+    "14": 0,
+    "15": 6,
+    "16": 0,
+    "17": 4,
+    "18": 0,
+    "19": 4,
+    "20": 0,
+    "21": 8,
+    "22": 1
+   },
+   "detail": {
+    "1": {
+     "race_pos": 15,
+     "race_status": "Lapped",
+     "quali_pos": null,
+     "sprint_pos": null,
+     "race": 1,
+     "pole": 0,
+     "sprint": 0,
+     "sprint_pole": 0,
+     "total": 1
+    },
+    "2": {
+     "race_pos": 9,
+     "race_status": "Lapped",
+     "quali_pos": 17,
+     "sprint_pos": 12,
+     "race": 7,
+     "pole": 0,
+     "sprint": 2,
+     "sprint_pole": 0,
+     "total": 9
+    },
+    "3": {
+     "race_pos": 15,
+     "race_status": "Finished",
+     "quali_pos": 16,
+     "sprint_pos": null,
+     "race": 1,
+     "pole": 0,
+     "sprint": 0,
+     "sprint_pole": 0,
+     "total": 1
+    },
+    "4": {
+     "race_pos": 9,
+     "race_status": "Finished",
+     "quali_pos": 13,
+     "sprint_pos": 13,
+     "race": 7,
+     "pole": 0,
+     "sprint": 1.5,
+     "sprint_pole": 0,
+     "total": 8.5
+    },
+    "5": {
+     "race_pos": 9,
+     "race_status": "Lapped",
+     "quali_pos": 15,
+     "sprint_pos": 10,
+     "race": 7,
+     "pole": 0,
+     "sprint": 3,
+     "sprint_pole": 0,
+     "total": 10
+    },
+    "6": {
+     "race_pos": 16,
+     "race_status": "Retired",
+     "quali_pos": 12,
+     "sprint_pos": null,
+     "race": 0,
+     "pole": 0,
+     "sprint": 0,
+     "sprint_pole": 0,
+     "total": 0
+    },
+    "7": {
+     "race_pos": 12,
+     "race_status": "Lapped",
+     "quali_pos": 16,
+     "sprint_pos": null,
+     "race": 4,
+     "pole": 0,
+     "sprint": 0,
+     "sprint_pole": 0,
+     "total": 4
+    },
+    "8": {
+     "race_pos": null,
+     "race_status": "Retired",
+     "quali_pos": 17,
+     "sprint_pos": null,
+     "race": 0,
+     "pole": 0,
+     "sprint": 0,
+     "sprint_pole": 0,
+     "total": 0
+    },
+    "10": {
+     "race_pos": 16,
+     "race_status": "Finished",
+     "quali_pos": 15,
+     "sprint_pos": null,
+     "race": 0,
+     "pole": 0,
+     "sprint": 0,
+     "sprint_pole": 0,
+     "total": 0
+    },
+    "11": {
+     "race_pos": 18,
+     "race_status": "Lapped",
+     "quali_pos": 18,
+     "sprint_pos": null,
+     "race": 0,
+     "pole": 0,
+     "sprint": 0,
+     "sprint_pole": 0,
+     "total": 0
+    },
+    "12": {
+     "race_pos": 16,
+     "race_status": "Lapped",
+     "quali_pos": 17,
+     "sprint_pos": 20,
+     "race": 0,
+     "pole": 0,
+     "sprint": 0,
+     "sprint_pole": 0,
+     "total": 0
+    },
+    "13": {
+     "race_pos": 13,
+     "race_status": "Finished",
+     "quali_pos": 15,
+     "sprint_pos": null,
+     "race": 3,
+     "pole": 0,
+     "sprint": 0,
+     "sprint_pole": 0,
+     "total": 3
+    },
+    "14": {
+     "race_pos": null,
+     "race_status": "Retired",
+     "quali_pos": 17,
+     "sprint_pos": null,
+     "race": 0,
+     "pole": 0,
+     "sprint": 0,
+     "sprint_pole": 0,
+     "total": 0
+    },
+    "15": {
+     "race_pos": 10,
+     "race_status": "Finished",
+     "quali_pos": 9,
+     "sprint_pos": null,
+     "race": 6,
+     "pole": 0,
+     "sprint": 0,
+     "sprint_pole": 0,
+     "total": 6
+    },
+    "16": {
+     "race_pos": 17,
+     "race_status": "Finished",
+     "quali_pos": 13,
+     "sprint_pos": null,
+     "race": 0,
+     "pole": 0,
+     "sprint": 0,
+     "sprint_pole": 0,
+     "total": 0
+    },
+    "17": {
+     "race_pos": 14,
+     "race_status": "Lapped",
+     "quali_pos": 14,
+     "sprint_pos": 12,
+     "race": 2,
+     "pole": 0,
+     "sprint": 2,
+     "sprint_pole": 0,
+     "total": 4
+    },
+    "18": {
+     "race_pos": 18,
+     "race_status": "Lapped",
+     "quali_pos": 19,
+     "sprint_pos": null,
+     "race": 0,
+     "pole": 0,
+     "sprint": 0,
+     "sprint_pole": 0,
+     "total": 0
+    },
+    "19": {
+     "race_pos": 12,
+     "race_status": "Finished",
+     "quali_pos": null,
+     "sprint_pos": null,
+     "race": 4,
+     "pole": 0,
+     "sprint": 0,
+     "sprint_pole": 0,
+     "total": 4
+    },
+    "20": {
+     "race_pos": 19,
+     "race_status": "Lapped",
+     "quali_pos": 15,
+     "sprint_pos": null,
+     "race": 0,
+     "pole": 0,
+     "sprint": 0,
+     "sprint_pole": 0,
+     "total": 0
+    },
+    "21": {
+     "race_pos": 8,
+     "race_status": "Finished",
+     "quali_pos": 14,
+     "sprint_pos": null,
+     "race": 8,
+     "pole": 0,
+     "sprint": 0,
+     "sprint_pole": 0,
+     "total": 8
+    },
+    "22": {
+     "race_pos": 15,
+     "race_status": "Lapped",
+     "quali_pos": 17,
+     "sprint_pos": null,
+     "race": 1,
+     "pole": 0,
+     "sprint": 0,
+     "sprint_pole": 0,
+     "total": 1
     }
    }
   },
@@ -4547,259 +5000,6 @@
    }
   },
   {
-   "key": "sainz",
-   "name": "Carlos Sainz",
-   "team": "Williams",
-   "owner": "Cooper",
-   "points": 55.5,
-   "tier": 2,
-   "penalty_points": 2,
-   "by_round": {
-    "1": 1,
-    "2": 9,
-    "3": 1,
-    "4": 8.5,
-    "5": 10,
-    "6": 0,
-    "7": 4,
-    "8": 0,
-    "10": 0,
-    "11": 0,
-    "12": 0,
-    "13": 3,
-    "14": 0,
-    "15": 6,
-    "16": 0,
-    "17": 4,
-    "18": 0,
-    "20": 0,
-    "21": 8,
-    "22": 1
-   },
-   "detail": {
-    "1": {
-     "race_pos": 15,
-     "race_status": "Lapped",
-     "quali_pos": null,
-     "sprint_pos": null,
-     "race": 1,
-     "pole": 0,
-     "sprint": 0,
-     "sprint_pole": 0,
-     "total": 1
-    },
-    "2": {
-     "race_pos": 9,
-     "race_status": "Lapped",
-     "quali_pos": 17,
-     "sprint_pos": 12,
-     "race": 7,
-     "pole": 0,
-     "sprint": 2,
-     "sprint_pole": 0,
-     "total": 9
-    },
-    "3": {
-     "race_pos": 15,
-     "race_status": "Finished",
-     "quali_pos": 16,
-     "sprint_pos": null,
-     "race": 1,
-     "pole": 0,
-     "sprint": 0,
-     "sprint_pole": 0,
-     "total": 1
-    },
-    "4": {
-     "race_pos": 9,
-     "race_status": "Finished",
-     "quali_pos": 13,
-     "sprint_pos": 13,
-     "race": 7,
-     "pole": 0,
-     "sprint": 1.5,
-     "sprint_pole": 0,
-     "total": 8.5
-    },
-    "5": {
-     "race_pos": 9,
-     "race_status": "Lapped",
-     "quali_pos": 15,
-     "sprint_pos": 10,
-     "race": 7,
-     "pole": 0,
-     "sprint": 3,
-     "sprint_pole": 0,
-     "total": 10
-    },
-    "6": {
-     "race_pos": 16,
-     "race_status": "Retired",
-     "quali_pos": 12,
-     "sprint_pos": null,
-     "race": 0,
-     "pole": 0,
-     "sprint": 0,
-     "sprint_pole": 0,
-     "total": 0
-    },
-    "7": {
-     "race_pos": 12,
-     "race_status": "Lapped",
-     "quali_pos": 16,
-     "sprint_pos": null,
-     "race": 4,
-     "pole": 0,
-     "sprint": 0,
-     "sprint_pole": 0,
-     "total": 4
-    },
-    "8": {
-     "race_pos": null,
-     "race_status": "Retired",
-     "quali_pos": 17,
-     "sprint_pos": null,
-     "race": 0,
-     "pole": 0,
-     "sprint": 0,
-     "sprint_pole": 0,
-     "total": 0
-    },
-    "10": {
-     "race_pos": 16,
-     "race_status": "Finished",
-     "quali_pos": 15,
-     "sprint_pos": null,
-     "race": 0,
-     "pole": 0,
-     "sprint": 0,
-     "sprint_pole": 0,
-     "total": 0
-    },
-    "11": {
-     "race_pos": 18,
-     "race_status": "Lapped",
-     "quali_pos": 18,
-     "sprint_pos": null,
-     "race": 0,
-     "pole": 0,
-     "sprint": 0,
-     "sprint_pole": 0,
-     "total": 0
-    },
-    "12": {
-     "race_pos": 16,
-     "race_status": "Lapped",
-     "quali_pos": 17,
-     "sprint_pos": 20,
-     "race": 0,
-     "pole": 0,
-     "sprint": 0,
-     "sprint_pole": 0,
-     "total": 0
-    },
-    "13": {
-     "race_pos": 13,
-     "race_status": "Finished",
-     "quali_pos": 15,
-     "sprint_pos": null,
-     "race": 3,
-     "pole": 0,
-     "sprint": 0,
-     "sprint_pole": 0,
-     "total": 3
-    },
-    "14": {
-     "race_pos": null,
-     "race_status": "Retired",
-     "quali_pos": 17,
-     "sprint_pos": null,
-     "race": 0,
-     "pole": 0,
-     "sprint": 0,
-     "sprint_pole": 0,
-     "total": 0
-    },
-    "15": {
-     "race_pos": 10,
-     "race_status": "Finished",
-     "quali_pos": 9,
-     "sprint_pos": null,
-     "race": 6,
-     "pole": 0,
-     "sprint": 0,
-     "sprint_pole": 0,
-     "total": 6
-    },
-    "16": {
-     "race_pos": 17,
-     "race_status": "Finished",
-     "quali_pos": 13,
-     "sprint_pos": null,
-     "race": 0,
-     "pole": 0,
-     "sprint": 0,
-     "sprint_pole": 0,
-     "total": 0
-    },
-    "17": {
-     "race_pos": 14,
-     "race_status": "Lapped",
-     "quali_pos": 14,
-     "sprint_pos": 12,
-     "race": 2,
-     "pole": 0,
-     "sprint": 2,
-     "sprint_pole": 0,
-     "total": 4
-    },
-    "18": {
-     "race_pos": 18,
-     "race_status": "Lapped",
-     "quali_pos": 19,
-     "sprint_pos": null,
-     "race": 0,
-     "pole": 0,
-     "sprint": 0,
-     "sprint_pole": 0,
-     "total": 0
-    },
-    "20": {
-     "race_pos": 19,
-     "race_status": "Lapped",
-     "quali_pos": 15,
-     "sprint_pos": null,
-     "race": 0,
-     "pole": 0,
-     "sprint": 0,
-     "sprint_pole": 0,
-     "total": 0
-    },
-    "21": {
-     "race_pos": 8,
-     "race_status": "Finished",
-     "quali_pos": 14,
-     "sprint_pos": null,
-     "race": 8,
-     "pole": 0,
-     "sprint": 0,
-     "sprint_pole": 0,
-     "total": 8
-    },
-    "22": {
-     "race_pos": 15,
-     "race_status": "Lapped",
-     "quali_pos": 17,
-     "sprint_pos": null,
-     "race": 1,
-     "pole": 0,
-     "sprint": 0,
-     "sprint_pole": 0,
-     "total": 1
-    }
-   }
-  },
-  {
    "key": "alonso",
    "name": "Fernando Alonso",
    "team": "Aston Martin",
@@ -4825,6 +5025,7 @@
     "16": 8,
     "17": 2.5,
     "18": 0,
+    "19": 0,
     "20": 4,
     "21": 0,
     "22": 0
@@ -5017,6 +5218,17 @@
      "sprint_pole": 0,
      "total": 0
     },
+    "19": {
+     "race_pos": null,
+     "race_status": "Retired",
+     "quali_pos": null,
+     "sprint_pos": null,
+     "race": 0,
+     "pole": 0,
+     "sprint": 0,
+     "sprint_pole": 0,
+     "total": 0
+    },
     "20": {
      "race_pos": 12,
      "race_status": "Lapped",
@@ -5057,7 +5269,7 @@
    "name": "Alexander Albon",
    "team": "Williams",
    "owner": "Brian",
-   "points": 21,
+   "points": 26,
    "tier": 2,
    "penalty_points": 2,
    "by_round": {
@@ -5078,6 +5290,7 @@
     "16": 0,
     "17": 0,
     "18": 0,
+    "19": 5,
     "20": 1,
     "21": 0,
     "22": 0
@@ -5270,6 +5483,17 @@
      "sprint_pole": 0,
      "total": 0
     },
+    "19": {
+     "race_pos": 11,
+     "race_status": "Finished",
+     "quali_pos": null,
+     "sprint_pos": null,
+     "race": 5,
+     "pole": 0,
+     "sprint": 0,
+     "sprint_pole": 0,
+     "total": 5
+    },
     "20": {
      "race_pos": 15,
      "race_status": "Lapped",
@@ -5380,6 +5604,7 @@
     "16": 4,
     "17": 0,
     "18": 1,
+    "19": 0,
     "20": 0,
     "21": 0,
     "22": 0
@@ -5572,6 +5797,17 @@
      "sprint_pole": 0,
      "total": 1
     },
+    "19": {
+     "race_pos": null,
+     "race_status": "Retired",
+     "quali_pos": null,
+     "sprint_pos": null,
+     "race": 0,
+     "pole": 0,
+     "sprint": 0,
+     "sprint_pole": 0,
+     "total": 0
+    },
     "20": {
      "race_pos": null,
      "race_status": "Retired",
@@ -5633,6 +5869,7 @@
     "16": 0,
     "17": 0,
     "18": 0,
+    "19": 0,
     "20": 0,
     "21": 0,
     "22": 0
@@ -5825,6 +6062,17 @@
      "sprint_pole": 0,
      "total": 0
     },
+    "19": {
+     "race_pos": 16,
+     "race_status": "Finished",
+     "quali_pos": null,
+     "sprint_pos": null,
+     "race": 0,
+     "pole": 0,
+     "sprint": 0,
+     "sprint_pole": 0,
+     "total": 0
+    },
     "20": {
      "race_pos": 18,
      "race_status": "Lapped",
@@ -5861,6 +6109,31 @@
    }
   },
   {
+   "key": "hirakawa",
+   "name": "Ryo Hirakawa",
+   "team": "Haas F1 Team",
+   "owner": "Unowned",
+   "points": 6,
+   "tier": null,
+   "penalty_points": 0,
+   "by_round": {
+    "19": 6
+   },
+   "detail": {
+    "19": {
+     "race_pos": 10,
+     "race_status": "Finished",
+     "quali_pos": null,
+     "sprint_pos": null,
+     "race": 6,
+     "pole": 0,
+     "sprint": 0,
+     "sprint_pole": 0,
+     "total": 6
+    }
+   }
+  },
+  {
    "key": "bottas",
    "name": "Valtteri Bottas",
    "team": "Cadillac F1 Team",
@@ -5886,6 +6159,7 @@
     "16": 0,
     "17": 0,
     "18": 0,
+    "19": 0,
     "20": 0,
     "21": 0,
     "22": 0
@@ -6071,6 +6345,17 @@
      "race_pos": null,
      "race_status": "Retired",
      "quali_pos": 22,
+     "sprint_pos": null,
+     "race": 0,
+     "pole": 0,
+     "sprint": 0,
+     "sprint_pole": 0,
+     "total": 0
+    },
+    "19": {
+     "race_pos": null,
+     "race_status": "Retired",
+     "quali_pos": null,
      "sprint_pos": null,
      "race": 0,
      "pole": 0,
