@@ -2,9 +2,9 @@
 """Fetch 2026 F1 data, apply the league's scoring rules, write docs/data.json.
 
 Sources
-  * Jolpica (Ergast successor): calendar, race, qualifying, sprint results, driver standings
-  * OpenF1: Sprint Qualifying results (needed for the 1.5 pt sprint pole; Jolpica lacks it)
-  * RacingNews365: FIA super-licence penalty points (only points issued this season)
+* Jolpica (Ergast successor): calendar, race, qualifying, sprint results, driver standings
+* OpenF1: Sprint Qualifying results (needed for the 1.5 pt sprint pole; Jolpica lacks it)
+* RacingNews365: FIA super-licence penalty points (only points issued this season)
 """
 import datetime as dt
 import json
@@ -36,19 +36,26 @@ warnings = []
 
 
 def get_json(url, params=None, tries=4):
+    last_error = None
     for i in range(tries):
         try:
             r = S.get(url, params=params, timeout=30)
             if r.status_code == 429:
+                last_error = "HTTP 429 (rate-limited)"
                 time.sleep(3 * (i + 1))
                 continue
             r.raise_for_status()
-            time.sleep(0.35)  # be polite to free APIs
+            time.sleep(0.5)  # be polite to free APIs
             return r.json()
         except Exception as e:  # noqa: BLE001
+            last_error = str(e)
             if i == tries - 1:
                 raise
             time.sleep(2 * (i + 1))
+    # Every attempt hit a 429 (the except branch above is only reached on other errors,
+    # which re-raise on the last try) - raise instead of silently falling through to None,
+    # which used to surface downstream as a confusing "'NoneType' object is not subscriptable".
+    raise RuntimeError(f"gave up after {tries} attempts ({last_error}): {url}")
 
 
 def jolpica(path):
@@ -88,10 +95,37 @@ def sprint_quali_winner(race_date: dt.date):
     return None
 
 
+def fetch_round_data(rnd, race, is_sprint):
+    """Fetch one round's race/qualifying/sprint results. Each piece is fetched independently
+    (its own try/except) so a failure in one (e.g. a rate-limited qualifying.json call) doesn't
+    also block the others - previously all three shared one try block, so a failure partway
+    through silently dropped whatever hadn't been fetched yet. Returns (race_res, quali_res,
+    sprint_res, list_of_error_strings)."""
+    race_res, quali_res, sprint_res = [], [], []
+    errors = []
+    try:
+        r = races_of(jolpica(f"{SEASON}/{rnd}/results.json"))
+        race_res = r[0]["Results"] if r else []
+    except Exception as e:  # noqa: BLE001
+        errors.append(f"race results fetch failed: {e}")
+    try:
+        q = races_of(jolpica(f"{SEASON}/{rnd}/qualifying.json"))
+        quali_res = q[0]["QualifyingResults"] if q else []
+    except Exception as e:  # noqa: BLE001
+        errors.append(f"qualifying fetch failed: {e}")
+    if is_sprint:
+        try:
+            sp = races_of(jolpica(f"{SEASON}/{rnd}/sprint.json"))
+            sprint_res = sp[0]["SprintResults"] if sp else []
+        except Exception as e:  # noqa: BLE001
+            errors.append(f"sprint fetch failed: {e}")
+    return race_res, quali_res, sprint_res, errors
+
+
 # ---------------------------------------------------------------- per round
 races_out = []
-driver_info = {}   # key -> {name, team, number}
-points = {}        # key -> {round -> breakdown}
+driver_info = {}  # key -> {name, team, number}
+points = {}  # key -> {round -> breakdown}
 seen_in_race = {}  # round -> set(keys) (to detect replaced / absent drivers)
 
 for race in calendar:
@@ -110,28 +144,41 @@ for race in calendar:
         races_out.append(entry)
         continue
 
-    race_res = quali_res = sprint_res = []
-    try:
-        r = races_of(jolpica(f"{SEASON}/{rnd}/results.json"))
-        race_res = r[0]["Results"] if r else []
-        q = races_of(jolpica(f"{SEASON}/{rnd}/qualifying.json"))
-        quali_res = q[0]["QualifyingResults"] if q else []
-        if is_sprint:
-            sp = races_of(jolpica(f"{SEASON}/{rnd}/sprint.json"))
-            sprint_res = sp[0]["SprintResults"] if sp else []
-    except Exception as e:  # noqa: BLE001
-        warnings.append(f"Round {rnd} ({race['raceName']}): Jolpica fetch failed: {e}")
+    race_res, quali_res, sprint_res, errs = fetch_round_data(rnd, race, is_sprint)
+    # Up to two more full attempts, with a growing pause - recovers almost every case where
+    # Jolpica's free tier rate-limited a request mid-run (the most common cause of a past round
+    # coming back incomplete). Each attempt's successful pieces are kept even if a later piece
+    # in that same attempt still fails.
+    for backoff in (5, 15):
+        if not errs:
+            break
+        time.sleep(backoff)
+        race_res2, quali_res2, sprint_res2, errs2 = fetch_round_data(rnd, race, is_sprint)
+        if not race_res and race_res2:
+            race_res = race_res2
+        if not quali_res and quali_res2:
+            quali_res = quali_res2
+        if not sprint_res and sprint_res2:
+            sprint_res = sprint_res2
+        errs = errs2
+    for e in errs:
+        warnings.append(f"Round {rnd} ({race['raceName']}): {e}")
 
     sq_winner = None
     if is_sprint and (sprint_res or rdate <= today + dt.timedelta(days=3)):
         try:
             sq_winner = sprint_quali_winner(rdate)
         except Exception as e:  # noqa: BLE001
-            warnings.append(f"Round {rnd}: sprint qualifying lookup failed: {e}")
-        if is_sprint and sprint_res and sq_winner is None:
+            try:
+                time.sleep(5)
+                sq_winner = sprint_quali_winner(rdate)
+            except Exception as e2:  # noqa: BLE001
+                warnings.append(f"Round {rnd}: sprint qualifying lookup failed: {e2}")
+        if sprint_res and sq_winner is None:
             warnings.append(f"Round {rnd} ({race['raceName']}): sprint pole not found; sprint pole points missing.")
 
     per = {}  # key -> dict of positions
+
     def slot(d):
         key = norm(d["Driver"]["familyName"])
         driver_info.setdefault(key, {})
@@ -201,9 +248,9 @@ def fetch_rn365():
     rows, seen = [], 0
     for h in soup.find_all(["h2", "h3"]):
         ht = h.get_text(" ", strip=True)
-        if not re.search(r"\bpoints?\b", ht, re.I) or not re.search(r"\s[-\u2013\u2014]\s", ht):
+        if not re.search(r"\bpoints?\b", ht, re.I) or not re.search(r"\s[-–—]\s", ht):
             continue
-        name = re.split(r"\s[-\u2013\u2014]\s", ht)[0].strip()
+        name = re.split(r"\s[-–—]\s", ht)[0].strip()
         seen += 1
         for el in h.find_all_next(["h2", "h3", "p", "li"]):
             if el.name in ("h2", "h3"):
@@ -214,18 +261,18 @@ def fetch_rn365():
                 continue
             yr = int(m.group(4))
             if yr != SEASON + 1:
-                continue                      # issued last season, does not count for this bet
+                continue  # issued last season, does not count for this bet
             mo, day = MONTHS[m.group(2).lower()], int(m.group(3))
             try:
                 issued = dt.date(yr - 1, mo, day)
-            except ValueError:                # 29 Feb
+            except ValueError:  # 29 Feb
                 issued = dt.date(yr - 1, mo, day - 1)
             reason = re.sub(r"^For\s+", "", m.group(5).strip().rstrip("."), flags=re.I)
             rows.append({"driver_raw": name, "date": issued.isoformat(),
                          "event": (reason[:1].upper() + reason[1:]) if reason else "Penalty points",
                          "session": "", "description": "", "points": NUM_WORDS[m.group(1).lower()]})
-    if seen == 0:
-        raise ValueError("no driver headings found (page layout changed?)")
+        if seen == 0:
+            raise ValueError("no driver headings found (page layout changed?)")
     return rows
 
 
