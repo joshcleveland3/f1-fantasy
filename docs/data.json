@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T20:43:22+00:00",
+ "generated_at": "2026-12-07T03:36:51+00:00",
  "season": 2026,
  "pot": 60,
  "season_complete": true,
@@ -245,7 +245,7 @@
      "name": "Lando Norris",
      "team": "McLaren",
      "tier": 1,
-     "points": 392.0,
+     "points": 389.0,
      "penalty_points": 0
     },
     {
@@ -312,7 +312,7 @@
     "20": 56.0,
     "21": 64.0,
     "22": 52.0,
-    "23": 46.0
+    "23": 43.0
    },
    "cumulative": [
     46.0,
@@ -337,14 +337,14 @@
     1195.0,
     1259.0,
     1311.0,
-    1357.0
+    1354.0
    ],
-   "gross": 1357.0,
+   "gross": 1354.0,
    "penalty_points": 7,
    "penalty_deduction": -35,
    "replacement_penalty": 0,
    "champion_bonus": 10,
-   "total": 1332.0,
+   "total": 1329.0,
    "rank": 1,
    "gap": 0.0
   },
@@ -458,7 +458,7 @@
    "champion_bonus": 0,
    "total": 1022.5,
    "rank": 2,
-   "gap": 309.5
+   "gap": 306.5
   },
   {
    "name": "Brian",
@@ -477,7 +477,7 @@
      "name": "George Russell",
      "team": "Mercedes",
      "tier": 1,
-     "points": 425.5,
+     "points": 428.5,
      "penalty_points": 0
     },
     {
@@ -536,7 +536,7 @@
     "20": 37.0,
     "21": 28.0,
     "22": 43.0,
-    "23": 30.0
+    "23": 33.0
    },
    "cumulative": [
     58.0,
@@ -561,16 +561,16 @@
     945.5,
     973.5,
     1016.5,
-    1046.5
+    1049.5
    ],
-   "gross": 1046.5,
+   "gross": 1049.5,
    "penalty_points": 7,
    "penalty_deduction": -35,
    "replacement_penalty": 0,
    "champion_bonus": 0,
-   "total": 1011.5,
+   "total": 1014.5,
    "rank": 3,
-   "gap": 320.5
+   "gap": 314.5
   }
  ],
  "drivers": [
@@ -1157,7 +1157,7 @@
    "name": "George Russell",
    "team": "Mercedes",
    "owner": "Brian",
-   "points": 425.5,
+   "points": 428.5,
    "tier": 1,
    "penalty_points": 0,
    "by_round": {
@@ -1183,7 +1183,7 @@
     "20": 15,
     "21": 7,
     "22": 27,
-    "23": 12
+    "23": 15
    },
    "detail": {
     "1": {
@@ -1429,15 +1429,15 @@
      "total": 27
     },
     "23": {
-     "race_pos": 5,
+     "race_pos": 4,
      "race_status": "Finished",
      "quali_pos": 3,
      "sprint_pos": null,
-     "race": 12,
+     "race": 15,
      "pole": 0,
      "sprint": 0,
      "sprint_pole": 0,
-     "total": 12
+     "total": 15
     }
    }
   },
@@ -1446,7 +1446,7 @@
    "name": "Lando Norris",
    "team": "McLaren",
    "owner": "Cooper",
-   "points": 392.0,
+   "points": 389.0,
    "tier": 1,
    "penalty_points": 0,
    "by_round": {
@@ -1472,7 +1472,7 @@
     "20": 33,
     "21": 24,
     "22": 12,
-    "23": 15
+    "23": 12
    },
    "detail": {
     "1": {
@@ -1718,15 +1718,15 @@
      "total": 12
     },
     "23": {
-     "race_pos": 4,
+     "race_pos": 5,
      "race_status": "Finished",
      "quali_pos": 7,
      "sprint_pos": null,
-     "race": 15,
+     "race": 12,
      "pole": 0,
      "sprint": 0,
      "sprint_pole": 0,
-     "total": 15
+     "total": 12
     }
    }
   },
