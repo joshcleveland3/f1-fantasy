@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T14:36:43+00:00",
+ "generated_at": "2027-01-01T07:12:52+00:00",
  "season": 2026,
  "pot": 60,
  "season_complete": true,
@@ -343,8 +343,8 @@
    "penalty_points": 7,
    "penalty_deduction": -35,
    "replacement_penalty": 0,
-   "champion_bonus": 0,
-   "total": 1319.0,
+   "champion_bonus": 10,
+   "total": 1329.0,
    "rank": 1,
    "gap": 0.0
   },
@@ -458,7 +458,7 @@
    "champion_bonus": 0,
    "total": 1022.5,
    "rank": 2,
-   "gap": 296.5
+   "gap": 306.5
   },
   {
    "name": "Brian",
@@ -570,7 +570,7 @@
    "champion_bonus": 0,
    "total": 1014.5,
    "rank": 3,
-   "gap": 304.5
+   "gap": 314.5
   }
  ],
  "drivers": [
@@ -6973,9 +6973,9 @@
   }
  ],
  "champion_leader": {
-  "key": null,
-  "name": null,
-  "owner": "Unowned"
+  "key": "antonelli",
+  "name": "Andrea Kimi Antonelli",
+  "owner": "Cooper"
  },
  "penalties": [
   {
@@ -7100,9 +7100,7 @@
   }
  ],
  "penalty_source": "RacingNews365",
- "warnings": [
-  "Driver standings unavailable: gave up after 4 attempts (HTTP 429 (rate-limited)): https://api.jolpi.ca/ergast/f1/2026/driverstandings.json"
- ],
+ "warnings": [],
  "tiers": {
   "1": [
    "Lando Norris",
